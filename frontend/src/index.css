@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Share+Tech+Mono&family=VT323&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Share Tech Mono', monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #ffffff;
+  color: #2a0a10;
+  letter-spacing: 0.02em;
+}
+
+code {
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.font-display {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 0.08em;
+}
+
+.font-mono-soft {
+  font-family: 'Share Tech Mono', monospace;
+}
+
+/* Decorative central red band */
+.red-band {
+  background: linear-gradient(180deg, #a00a18 0%, #7a0612 50%, #5c0410 100%);
+}
+
+/* Hover transitions only for interactive elements */
+button, a, input, textarea {
+  transition: color 200ms ease, background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
+}
+
+/* Custom selection */
+::selection {
+  background: #8a0a14;
+  color: #fff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #fff; }
+::-webkit-scrollbar-thumb { background: #5c0410; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #8a0a14; }
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 348 70% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 348 70% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 348 70% 12%;
+    --primary: 352 87% 32%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 348 45% 25%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 348 30% 35%;
+    --accent: 352 60% 40%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 40%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 348 20% 88%;
+    --input: 348 20% 88%;
+    --ring: 352 87% 32%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground; }
+}
+
+/* Reveal animation */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fadeUp 700ms ease both; }
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.slide-left { animation: slideInLeft 800ms ease both; }
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.slide-right { animation: slideInRight 800ms ease both; }

@@ -1,0 +1,73 @@
+.App { min-height: 100vh; }
+
+/* Split portrait treatment for hero image */
+.split-portrait {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+}
+.split-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(100%) contrast(1.15);
+}
+.split-portrait::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 50%;
+  background: linear-gradient(180deg, rgba(160,10,24,0.85), rgba(92,4,16,0.95));
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+.split-portrait::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: rgba(255,255,255,0.6);
+}
+
+/* Project card hover */
+.project-card {
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px -12px rgba(138, 10, 20, 0.35);
+}
+
+/* Input rounded pill */
+.input-pill {
+  background: #fff;
+  border-radius: 9999px;
+  border: none;
+  padding: 18px 28px;
+  width: 100%;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.95rem;
+  color: #3a0a12;
+  outline: none;
+  box-shadow: 0 2px 0 rgba(0,0,0,0.05);
+}
+.input-pill::placeholder { color: #8a0a14; letter-spacing: 0.1em; text-transform: uppercase; }
+.input-pill:focus { box-shadow: 0 0 0 3px rgba(255,255,255,0.4); }
+
+.textarea-pill {
+  background: #fff;
+  border-radius: 28px;
+  border: none;
+  padding: 20px 28px;
+  width: 100%;
+  min-height: 140px;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.95rem;
+  color: #3a0a12;
+  outline: none;
+  resize: none;
+}
+.textarea-pill::placeholder { color: #8a0a14; letter-spacing: 0.1em; text-transform: uppercase; }
