@@ -27,9 +27,9 @@ code {
   font-family: 'Share Tech Mono', monospace;
 }
 
-/* Decorative central red band */
+/* Decorative central red band (continuous gradient) */
 .red-band {
-  background: linear-gradient(180deg, #a00a18 0%, #7a0612 50%, #5c0410 100%);
+  background: linear-gradient(180deg, #8f0302 0%, #4d0000 100%);
 }
 
 /* Hover transitions only for interactive elements */

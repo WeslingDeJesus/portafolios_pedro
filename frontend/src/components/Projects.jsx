@@ -22,24 +22,16 @@ const Projects = () => {
 
   return (
     <section id="proyectos" className="relative py-24 md:py-32 overflow-hidden">
-      {/* Vertical band */}
-      <div
-        aria-hidden
-        className="absolute inset-y-0 left-1/2 -translate-x-1/2 w-[30%] md:w-[24%] red-band"
-      />
-
       <div className="relative max-w-[1440px] mx-auto px-6 md:px-10">
-        <div className="grid grid-cols-12 gap-8 mb-14">
-          <div className="col-span-12 md:col-span-5 flex items-center md:justify-center">
-            <h2 className="font-display text-5xl md:text-6xl font-bold tracking-[0.15em] text-white drop-shadow-[0_4px_8px_rgba(0,0,0,0.5)]">
-              PROYECTOS
-            </h2>
-          </div>
-          <div className="col-span-12 md:col-span-6 md:col-start-7">
+        <div className="relative grid grid-cols-12 gap-8 mb-14 items-start min-h-[180px]">
+          <div className="col-span-12 md:col-start-7 md:col-span-6">
             <p className="font-mono-soft text-[13px] md:text-sm uppercase leading-[1.9] tracking-[0.08em] text-[#2a0a10]">
               {profile.projectsDescription}
             </p>
           </div>
+          <h2 className="col-span-12 text-center md:absolute md:left-1/2 md:-translate-x-1/2 md:bottom-[-30px] font-display text-5xl md:text-6xl font-bold tracking-[0.15em] text-white drop-shadow-[0_4px_8px_rgba(0,0,0,0.6)] whitespace-nowrap z-10">
+            PROYECTOS
+          </h2>
         </div>
 
         {/* Carousel */}

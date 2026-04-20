@@ -10,12 +10,6 @@ const Hero = () => {
 
   return (
     <section id="top" className="relative min-h-screen pt-28 pb-10 overflow-hidden">
-      {/* Vertical red band */}
-      <div
-        aria-hidden
-        className="absolute inset-y-0 left-1/2 -translate-x-1/2 w-[28%] md:w-[22%] lg:w-[18%] red-band"
-      />
-
       <div className="relative max-w-[1440px] mx-auto px-6 md:px-10 grid grid-cols-12 gap-6 min-h-[calc(100vh-120px)]">
         {/* Left text block */}
         <div className="col-span-12 md:col-span-3 flex flex-col justify-end pb-16 slide-left">

@@ -4,12 +4,6 @@ import { profile } from "../mock";
 const About3D = () => {
   return (
     <section id="sobre-mi" className="relative py-20 md:py-28 overflow-hidden">
-      {/* Vertical red band */}
-      <div
-        aria-hidden
-        className="absolute inset-y-0 left-[22%] w-[26%] red-band opacity-95"
-      />
-
       <div className="relative max-w-[1440px] mx-auto px-6 md:px-10 grid grid-cols-12 gap-8 items-center">
         {/* Character image on left-center */}
         <div className="col-span-12 md:col-span-6 flex justify-center">

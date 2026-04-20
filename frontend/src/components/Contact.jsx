@@ -33,12 +33,6 @@ const Contact = () => {
 
   return (
     <section id="contactame" className="relative py-24 md:py-32 overflow-hidden">
-      {/* Vertical band */}
-      <div
-        aria-hidden
-        className="absolute inset-y-0 left-1/2 -translate-x-1/2 w-[30%] md:w-[24%] red-band"
-      />
-
       <div className="relative max-w-[1200px] mx-auto px-6 md:px-10">
         <h2 className="font-display text-center text-5xl md:text-6xl font-bold tracking-[0.2em] text-white drop-shadow-[0_4px_8px_rgba(0,0,0,0.5)] mb-14">
           CONTACTAME
